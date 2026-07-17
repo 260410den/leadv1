@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Lead Finder</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Lead Finder</h1>
+
+        <input
+        type="text"
+        id="keyword"
+        placeholder="Masukkan keyword perusahaan">
+
+       <button onclick="cari()">
+    Cari
+</button>
+
+        <hr>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Nama</th>
+                    <th>Email</th>
+                    <th>Telepon</th>
+                    <th>Alamat</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="hasil">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+<script src="/static/script.js"></script>
+
+</body>
+
+</html>
